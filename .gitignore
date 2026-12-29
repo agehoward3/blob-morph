@@ -1,3 +1,5 @@
 node_modules/
 test*.mjs
 dbg_*.png
+v2_*.js
+v1_index.html
